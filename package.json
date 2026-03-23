@@ -1,7 +1,7 @@
 {
   "name": "@rn-org/react-native-thread",
-  "version": "0.1.0",
-  "description": "@rn-org/react-native-thread",
+  "version": "0.8.3",
+  "description": "Run JavaScript on real background threads in React Native — no Workers, no Worklets. Uses Hermes on both iOS and Android, each on a dedicated OS-level thread. Built as a New Architecture TurboModule.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
   "exports": {
@@ -10,6 +10,7 @@
       "types": "./lib/typescript/src/index.d.ts",
       "default": "./lib/module/index.js"
     },
+    "./babel-plugin": "./src/babel-plugin.js",
     "./package.json": "./package.json"
   },
   "files": [
@@ -20,6 +21,7 @@
     "cpp",
     "*.podspec",
     "react-native.config.js",
+    "README.md",
     "!ios/build",
     "!android/build",
     "!android/gradle",
@@ -43,18 +45,26 @@
   "keywords": [
     "react-native",
     "ios",
-    "android"
+    "android",
+    "thread",
+    "background-thread",
+    "multithreading",
+    "hermes",
+    "turbo-module",
+    "new-architecture",
+    "worker",
+    "resolveThreadMessage"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sriharsha-rently/rn-org-react-native-thread.git"
+    "url": "git+https://github.com/rn-org/react-native-thread.git"
   },
-  "author": "sriharsha-rently <sriharsha.m@rently.com> (https://github.com/sriharsha-rently)",
+  "author": "sriharshamadamanchi <sriharshamadamanchiz@gmail.com> (https://github.com/rn-org)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/sriharsha-rently/rn-org-react-native-thread/issues"
+    "url": "https://github.com/rn-org/react-native-thread/issues"
   },
-  "homepage": "https://github.com/sriharsha-rently/rn-org-react-native-thread#readme",
+  "homepage": "https://github.com/rn-org/react-native-thread#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

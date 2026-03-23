@@ -16,5 +16,12 @@ Pod::Spec.new do |s|
   s.source_files = "ios/**/*.{h,m,mm,swift,cpp}"
   s.private_header_files = "ios/**/*.h"
 
+  s.pod_target_xcconfig = {
+    "CLANG_CXX_LANGUAGE_STANDARD" => "c++17",
+    "HEADER_SEARCH_PATHS" => "$(PODS_ROOT)/hermes-engine/destroot/include $(PODS_CONFIGURATION_BUILD_DIR)/hermes-engine/destroot/include",
+  }
+
   install_modules_dependencies(s)
+
+  s.dependency "hermes-engine"
 end

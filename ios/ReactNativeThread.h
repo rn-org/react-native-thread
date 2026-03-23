@@ -1,5 +1,6 @@
+#import <React/RCTEventEmitter.h>
 #import <ReactNativeThreadSpec/ReactNativeThreadSpec.h>
 
-@interface ReactNativeThread : NSObject <NativeReactNativeThreadSpec>
+@interface ReactNativeThread : RCTEventEmitter <NativeReactNativeThreadSpec>
 
 @end
